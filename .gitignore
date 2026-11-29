@@ -1,0 +1,16 @@
+# 运行时生成
+settings.txt
+*.log
+
+# 编译产物
+*.exe
+obj/
+bin/
+
+# 开发过程产物（本地留档，不进仓库）
+test/
+tools/__pycache__/
+__pycache__/
+*.pyc
+tools/make_eyes.py
+tools/transplant_eyes.py
